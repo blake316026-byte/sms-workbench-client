@@ -1,17 +1,17 @@
 # SMS Workbench Client
 
-**统一完整版 v0.5.9**。每个系统只有一个下载包，新用户和两种旧版用户共用，不再区分 full/public。Windows 为未签名版。
+**统一完整版 v0.5.10**。每个系统只有一个下载包，新用户和两种旧版用户共用，不再区分 full/public。Windows 为未签名版。
 
-本次同步更新 macOS 和 Windows。切换 NPG 平台后，网页自动弹出的同类通知会自动关闭，通知中心可手动查看。当前页、独立窗口、已操作表单和执行中的任务继续受到保护。
+macOS 新增同平台多窗口、Google 首次绑定二维码识别和动态码倒计时。Windows x64 包继续提供统一完整版的现有功能。
 
 ## 下载
 
 | 系统 | 统一下载 |
 | --- | --- |
-| macOS 13+，Apple Silicon / Intel | [下载 macOS 安装包](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.9/SMS-Workbench-macOS-universal-v0.5.9.dmg) |
-| Windows 10/11 x64 | [下载 Windows 客户端](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.9/SMS-Workbench-Windows-x64-v0.5.9.zip) |
+| macOS 13+，Apple Silicon / Intel | [下载 macOS 安装包](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.10/SMS-Workbench-macOS-universal-v0.5.10.dmg) |
+| Windows 10/11 x64 | [下载 Windows 客户端](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.10/SMS-Workbench-Windows-x64-v0.5.10.zip) |
 
-[最新版本说明](https://github.com/blake316026-byte/sms-workbench-client/releases/latest) · [SHA-256 校验值](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.9/SHA256SUMS-v0.5.9.txt)
+[最新版本说明](https://github.com/blake316026-byte/sms-workbench-client/releases/latest) · [SHA-256 校验值](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.10/SHA256SUMS-v0.5.10.txt)
 
 ## 功能与数据
 
