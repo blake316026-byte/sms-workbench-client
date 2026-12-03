@@ -1,17 +1,17 @@
 # SMS Workbench Client
 
-**统一完整版 v0.5.11**。每个系统只有一个下载包，新用户和两种旧版用户共用，不再区分 full/public。Windows 为未签名版。
+**统一完整版 v0.5.12**。每个系统只有一个下载包，新用户和两种旧版用户共用，不再区分 full/public。Windows 为未签名版。
 
-macOS 自动登录设置支持查看、编辑密码与 Google 密钥，并可复制当前验证码。
+支付通道查询和启停回读提速。macOS 支持分批显示已读通道，刷新期间可切换筛选。
 
 ## 下载
 
 | 系统 | 统一下载 |
 | --- | --- |
-| macOS 13+，Apple Silicon / Intel | [Mac 下载](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.11/SMS-Workbench-macOS-universal-v0.5.11.dmg) |
-| Windows 10/11 x64 | [Windows 下载](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.11/SMS-Workbench-Windows-x64-v0.5.11.zip) |
+| macOS 13+，Apple Silicon / Intel | [Mac 下载](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.12/SMS-Workbench-macOS-universal-v0.5.12.dmg) |
+| Windows 10/11 x64 | [Windows 下载](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.12/SMS-Workbench-Windows-x64-v0.5.12.zip) |
 
-[最新版本说明](https://github.com/blake316026-byte/sms-workbench-client/releases/latest) · [SHA-256 校验值](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.11/SHA256SUMS-v0.5.11.txt)
+[最新版本说明](https://github.com/blake316026-byte/sms-workbench-client/releases/latest) · [SHA-256 校验值](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.12/SHA256SUMS-v0.5.12.txt)
 
 ## 功能与数据
 
