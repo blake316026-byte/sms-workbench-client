@@ -8,10 +8,12 @@
 
 | 系统 | 统一下载 |
 | --- | --- |
-| macOS 13+，Apple Silicon / Intel | [Mac 下载](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.12/SMS-Workbench-macOS-universal-v0.5.12.dmg) |
-| Windows 10/11 x64 | [Windows 下载](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.12/SMS-Workbench-Windows-x64-v0.5.12.zip) |
+| macOS 13+，Apple Silicon / Intel | [Mac 下载](https://blake316026-byte.github.io/sms-workbench-client/mac/) |
+| Windows 10/11 x64 | [Windows 下载](https://blake316026-byte.github.io/sms-workbench-client/windows/) |
 
 [最新版本说明](https://github.com/blake316026-byte/sms-workbench-client/releases/latest) · [SHA-256 校验值](https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.12/SHA256SUMS-v0.5.12.txt)
+
+上方两个下载页可长期分享，打开时会读取 GitHub 最新正式发行。发布新版时保留现有的 Mac 和 Windows 资产命名，发布后核对两个页面的版本和按钮。
 
 ## 功能与数据
 
