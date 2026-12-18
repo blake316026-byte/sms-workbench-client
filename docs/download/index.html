@@ -12,22 +12,29 @@
   <div class="layout" data-repository="blake316026-byte/sms-workbench-client">
     <header>
       <h1>运营工作台 完整版</h1>
-      <p aria-live="polite">版本 <span data-version>v0.5.19</span></p>
+      <p aria-live="polite">版本 <span data-version>v0.5.20</span></p>
     </header>
     <main>
       <div class="downloads">
         <section class="download-option" data-installer="SMS-Workbench-macOS-universal" data-suffix=".dmg">
-          <a class="download" data-download href="https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.19/SMS-Workbench-macOS-universal-v0.5.19.dmg">Mac 下载</a>
-          <p class="details">macOS 13+ · Apple Silicon / Intel · <span data-size>49.0 MB</span></p>
+          <a class="download" data-download href="https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.20/SMS-Workbench-macOS-universal-v0.5.20.dmg">Mac 下载</a>
+          <p class="details">macOS 13+ · Apple Silicon / Intel · <span data-size>49.1 MB</span></p>
           <p class="instructions">退出旧客户端，打开 DMG，运行 <strong>安装运营工作台</strong>。</p>
         </section>
         <section class="download-option" data-installer="SMS-Workbench-Windows-x64" data-suffix=".zip">
-          <a class="download" data-download href="https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.19/SMS-Workbench-Windows-x64.zip">Windows 下载</a>
+          <a class="download" data-download href="https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.20/SMS-Workbench-Windows-x64.zip">Windows 下载</a>
           <p class="details">Windows 10 / 11 · x64 · 未签名 · <span data-size>164.5 MB</span></p>
           <p class="instructions">回到「下载」列表，右键点击 ZIP 文件，选择 <strong>全部解压</strong>，再点 <strong>提取</strong>。</p>
           <p class="instructions">看到「压缩大小」列时，当前仍在浏览 ZIP。请从解压后新生成的文件夹打开。<br>首次使用，双击 <strong>首次使用-打开运营工作台</strong>。<br>已有旧版，先退出旧客户端，再双击 <strong>已有旧版-升级运营工作台</strong>。</p>
         </section>
       </div>
+      <details class="instructions">
+        <summary><strong>本次更新了哪些审核规则和查询功能？</strong></summary>
+        <p>规则 1 新增「订单提醒」。精确匹配该标签时建议上报，博主类标签仍优先排除。</p>
+        <p>美国平台的待审核订单按平台独立采集。遇到临时取数失败时，在首次判断的有效期内重试一次。</p>
+        <p>人员订单缺少历史结果时，可根据采集记录查看原因，例如查询超时、平台限流或登录未就绪。日报、订单清单和规则结果继续在本机保留近 7 天。</p>
+        <p>Mac 版对每笔提现挂单单独计时，最多同时核查两笔。前一单查询较慢时，后面的订单仍有完整的取数时间。报警阈值和防重复发送设置不变。</p>
+      </details>
       <details class="instructions">
         <summary><strong>如何查看美国出款订单命中了哪些规则？</strong></summary>
         <p>打开「提现审核人员查询 → 美国数据情况」，按平台当地的订单创建日期查询。默认查看原表 5 台，也可选择美国全部平台或单个平台。</p>
@@ -53,7 +60,7 @@
       <p class="notice" data-notice role="status" hidden>暂时无法核对最新版。可以下载上面显示的版本，或查看 GitHub 版本说明。</p>
       <nav class="utilities" aria-label="发布信息">
         <a href="https://github.com/blake316026-byte/sms-workbench-client/releases/latest">版本说明</a>
-        <a data-checksum href="https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.19/SHA256SUMS-v0.5.19.txt">SHA-256 校验值</a>
+        <a data-checksum href="https://github.com/blake316026-byte/sms-workbench-client/releases/download/v0.5.20/SHA256SUMS-v0.5.20.txt">SHA-256 校验值</a>
       </nav>
     </main>
   </div>
