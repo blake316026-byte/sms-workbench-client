@@ -1,0 +1,2 @@
+acb88002ce7f2368a9d813dc99ae11086e70143dfbbc529b421852764a1b816d  SMS-Workbench-macOS-universal-v0.5.22.dmg
+e09b603bfe1f3722b2bcac4428f70c501bc2272120c8ff89395e1d632192b61c  SMS-Workbench-Windows-x64.zip
