@@ -1,0 +1,2 @@
+012d06d93e5e31523a91abcd07d6bf20bd9fd339fc8dacbad4dce927fc985ed0  SMS-Workbench-macOS-universal.dmg
+9b4c49764401c75606b9ea7eefef56bdfedb0be3dcce910fbd91ad56b9990df4  SMS-Workbench-Windows-x64.zip
